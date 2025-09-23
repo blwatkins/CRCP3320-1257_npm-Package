@@ -1,0 +1,20 @@
+{
+  "name": "crcp3320-1257_npm-package",
+  "version": "0.0.1",
+  "description": "npm Package example for CRCP 3320; Fall 2025 term.",
+  "homepage": "https://github.com/blwatkins/CRCP3320-1257_Static-Website#readme",
+  "bugs": {
+    "url": "https://github.com/blwatkins/CRCP3320-1257_Static-Website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blwatkins/CRCP3320-1257_Static-Website.git"
+  },
+  "license": "MIT",
+  "author": "brittni watkins",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
